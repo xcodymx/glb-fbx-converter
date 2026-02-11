@@ -46,26 +46,23 @@ A powerful, bidirectional **GLB/glTF ↔ FBX** converter for the Unity Editor. C
 
 ## Installation
 
-### Option 1: Unity Asset Store (Recommended)
-
-1. Open the [GLB ↔ FBX Converter](https://assetstore.unity.com/) page on the Unity Asset Store
-2. Click **Add to My Assets**, then **Open in Unity**
-3. In the Package Manager, click **Import**
-
-### Option 2: Git URL (Package Manager)
+### Option 1: Git URL (Package Manager)
 
 1. In Unity, go to **Window > Package Manager**
 2. Click the **+** button → **Add package from git URL...**
 3. Paste:
    ```
-   https://github.com/<your-username>/glb-fbx-converter.git?path=com.codytools.glb-fbx-converter
+   https://github.com/xcodymx/glb-fbx-converter.git
    ```
 4. Click **Add**
 
-### Option 3: Manual Download
+### Option 2: Manual Download
 
-1. Download or clone the repository
-2. Copy the `com.codytools.glb-fbx-converter` folder into your project's `Packages/` directory
+1. Download or clone the repository:
+   ```
+   git clone https://github.com/xcodymx/glb-fbx-converter.git
+   ```
+2. Copy the folder into your project's `Packages/` directory
 3. Unity will detect and import the package automatically
 
 ### Dependencies
