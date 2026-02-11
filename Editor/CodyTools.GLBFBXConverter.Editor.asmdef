@@ -1,0 +1,30 @@
+{
+    "name": "CodyTools.GLBFBXConverter.Editor",
+    "rootNamespace": "CodyTools.GLBFBXConverter",
+    "references": [
+        "glTFast",
+        "Unity.Formats.Fbx.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.cloud.gltfast",
+            "expression": "6.0.0",
+            "define": "HAS_GLTFAST"
+        },
+        {
+            "name": "com.unity.formats.fbx",
+            "expression": "5.0.0",
+            "define": "HAS_FBX_EXPORTER"
+        }
+    ],
+    "noEngineReferences": false
+}

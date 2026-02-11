@@ -1,0 +1,35 @@
+{
+    "name": "com.codytools.glb-fbx-converter",
+    "version": "1.7.0",
+    "displayName": "GLB \u2194 FBX Converter",
+    "description": "Bidirectional GLB/glTF \u2194 FBX converter for Unity. Batch convert 3D models with full texture extraction, material preservation, LOD generation, animation extraction, and prefab creation. Supports PNG, TGA, EXR, and JPEG texture output with automatic resizing.",
+    "unity": "6000.0",
+    "unityRelease": "0f1",
+    "documentationUrl": "",
+    "changelogUrl": "",
+    "licensesUrl": "",
+    "license": "MIT",
+    "dependencies": {
+        "com.unity.cloud.gltfast": "6.0.0",
+        "com.unity.formats.fbx": "5.0.0"
+    },
+    "keywords": [
+        "glb",
+        "fbx",
+        "gltf",
+        "converter",
+        "3d",
+        "model",
+        "import",
+        "export",
+        "batch",
+        "texture",
+        "lod",
+        "animation"
+    ],
+    "author": {
+        "name": "Cody"
+    },
+    "type": "tool",
+    "samples": []
+}
